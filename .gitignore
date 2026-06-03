@@ -1,0 +1,9 @@
+# Personal data — never upload these
+bio.txt
+chat.txt
+journal.json
+config.txt
+*.zip
+*.opus
+*.mp4
+*.webp

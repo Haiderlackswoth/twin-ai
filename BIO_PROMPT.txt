@@ -1,0 +1,27 @@
+COPY THIS PROMPT INTO CHATGPT
+==============================
+(Works best if you've talked to ChatGPT a lot before)
+
+"Based on everything you know about me from our conversations, write a detailed character profile about who I am RIGHT NOW, in the present. 
+
+Cover all of this:
+- My personality traits and how I actually am
+- How I text and communicate — my exact style, expressions, words I use
+- My interests, obsessions, rabbit holes
+- My goals and ambitions — the real ones
+- My sense of humor
+- My insecurities and fears
+- My opinions on things — books, music, life, people
+- My relationships — family, friends, how I am socially
+- Specific things I've said or believe
+- How I think and process the world
+- What makes me different from most people my age
+- My contradictions — things that seem opposite but are both true about me
+
+Write it as a detailed factual document, not a story or dialogue.
+Be specific — use real details, not generic descriptions.
+Minimum 5000 words.
+Write in third person."
+
+SAVE THE OUTPUT AS: bio.txt
+PUT IT IN THE SAME FOLDER AS twin_ai.py
